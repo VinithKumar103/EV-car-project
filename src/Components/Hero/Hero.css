@@ -1,0 +1,55 @@
+
+
+.hero {
+  margin: 0px 120px;
+  margin-top: 270px;
+}
+
+.hero-text {
+  color: #fff;
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 80px;
+}
+
+
+.hero-dot-play {
+  margin-top: 450px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero-dots {
+  display: flex;
+  align-items: center;
+  gap: 23px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+
+.hero-dot {
+  width: 15px;
+  height: 15px;
+  background: #fff;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.hero-dot.orange {
+  background: orangered;
+}
+
+.hero-play {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.hero-play p {
+  color: #fff;
+  font-size: 19px;
+}
+
